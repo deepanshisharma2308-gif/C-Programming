@@ -17,7 +17,7 @@ int main(){
 		printf("Grade= CD");
 	}else if(marks< 45 && marks>=40){
 		printf("Grade= D");
-	}else if(marks< 40){
+	}else if(marks< 40 && marks >= 0){
 		printf("Grade= F");
 	}else{
 		printf("Invalid input.");
