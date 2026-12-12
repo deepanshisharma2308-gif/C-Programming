@@ -10,6 +10,6 @@ int main() {
   printf("\nEnter your third number: ");
   scanf("%f", &c);
   sum = a+b+c;
-  printf("The sum of a, b, and c is %f.", sum);
+  printf("The sum of a, b, and c is %.2f.", sum);
   return 0;
 }
