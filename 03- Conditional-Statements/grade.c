@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
 	float marks; 
-	printf("Enter your marks: ");
+	printf("Enter your marks (from 0 to 100): ");
 	scanf("%f", &marks);
 	if(marks>=85 && marks<= 100){
 		printf("Grade = A");
@@ -19,6 +19,8 @@ int main(){
 		printf("Grade= D");
 	}else if(marks< 40){
 		printf("Grade= F");
+	}else{
+		printf("Invalid input.");
 	}
 	return 0;
 }
