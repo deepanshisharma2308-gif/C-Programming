@@ -13,13 +13,13 @@ int main(){
 		printf("%d is uniquely greatest among all three integers.", b);
 	}else if(c>b && c>a){
 		printf("%d is uniquely greatest among all three integers.", c);
-	}else if (a=b && a>c){
+	}else if (a==b && a>c){
 		printf("a and b are tied for the greatest.");
-	}else if(b=c && c> a){
+	}else if(b==c && c> a){
 		printf("b and c are tied for the greatest.");
-	}else if(a=c && a> b){
+	}else if(a==c && a> b){
 		printf("a and c are tied for the greatest.");
-	}else if(a=b=c){
+	}else{
 		printf("All the three numbers are equal.");
 	}
 	return 0;
