@@ -1,44 +1,28 @@
 #include <stdio.h>
 int main(){
-	int n, n1,  j, div,  i, remainder_sq, remainder_n, count_n, count_sq, num_n;
-	long long num_q, q,  num_sq=0;
-	num_n=0;
+	int n, count_n, n1,sq, i, div=1;
+	int sum=0;
 	count_n=0;
-	count_sq=0;
-	printf("Automorphic Number Checker\nEnter your number: ");
-	scanf("%d", &n);
-	n1 = n;
+	printf("Automorphic Number Calculator\nEnter your number: ");
+	scanf("%d",&n);
+	n1=n;
+	if(n==0){
+		count_n=1;
+	}
 	while(n>0){
-		count_n ++;
+		count_n++;
 		n /=10;
 	}
 	n=n1;
-	q = n*n;
-	while(q>0){
-	   remainder_sq = q%10;
-	   num_sq = num_sq*10 + remainder_sq;
-	   q/=10;
-    }
-    num_q = num_sq;
-    while(num_sq>0){
-    	count_sq++;
-    	num_sq /= 10;
+	sq=n*n;
+	for(i=1; i<=count_n;i++){
+		div *=10;
 	}
-	num_sq = num_q;
-    while(n>0){
-	   remainder_n = n%10;
-	   num_n = num_n*10 + remainder_n;
-	   n /=10;
-    }
-    n=n1;
-     div =1;
-    for(j=0; j< count_sq-count_n; j++){
-    	div *=10;
-	}
-	if(num_n == num_sq/div){
+	sum = sq%div;
+	if(n1==sum){
 		printf("%d is Automorphic.", n1);
 	}else{
-		printf("%d is not automorphic.",n1);
+		printf("%d is not Automorphic.",n1);
 	}
 	return 0;
 }
