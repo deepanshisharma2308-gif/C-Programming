@@ -26,7 +26,7 @@ int main(){
            a[index]=a[i]; 
     }
     a[0]=temp;
-    printf("\nShifted Array: ");
+    printf("\nRight Rotated Array: ");
     for (int i = 0; i < n; i++)
     {
         printf(" %d ", a[i]);
