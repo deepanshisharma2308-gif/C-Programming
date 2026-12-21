@@ -20,7 +20,7 @@ int main(){
         printf(" %d ", a[i]);
     }
     int temp=a[0];
-    for (int i = 0; i < n; i++)
+    for (int i = 1; i < n; i++)
     {
         int index =i-1;
            a[index]=a[i]; 
