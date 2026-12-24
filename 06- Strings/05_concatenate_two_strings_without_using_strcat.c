@@ -7,7 +7,6 @@ int main(){
     fgets(str2,50,stdin);
     char strout[99];
     int index=0;
-    int index1==index;
     for (int i = 0; str1[i]!='\0'; i++)
     {
         if (str1[i]=='\n')
@@ -31,6 +30,7 @@ int main(){
         strout[i]=str1[i];
         index=i+1;
     }
+    int index1=index;
     for (int i = 0; str2[i]!='\0'; i++)
     {
         strout[i+index]=str2[i];
