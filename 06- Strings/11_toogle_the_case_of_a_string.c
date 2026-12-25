@@ -22,6 +22,6 @@ int main(){
             input[i]= toupper(input[i]);
         }
     }
-    printf("Toogled string: %s", input);
+    printf("Toggled string: %s", input);
     return 0;
 }
