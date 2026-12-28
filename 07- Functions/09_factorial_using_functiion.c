@@ -3,7 +3,8 @@ long long factorial(int a){
     long long fact=1;
     if (a<0)
     {
-        fact = -fact; 
+        fact = -fact;
+        a=-a; 
     }
     
     if (a!=0)
