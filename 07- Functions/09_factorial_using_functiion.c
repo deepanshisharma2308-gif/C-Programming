@@ -20,13 +20,6 @@ int main(){
     printf("Enter a number: ");
     scanf("%d",&n);
     long long ans=factorial(n);
-    if (n>=0)
-    {
-        printf("%d! = %lld",n,ans);
-    }
-    else{
-        printf("%d! = -%lld",n,ans);
-    }
-    
+    printf("%d! = %lld",n,ans);
     return 0;
 }
