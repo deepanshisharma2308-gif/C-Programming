@@ -1,6 +1,6 @@
 #include<stdio.h>
 long long factorial(int a){
-    int fact=1;
+    long long fact=1;
     if (a<0)
     {
         fact = -fact;
