@@ -3,8 +3,7 @@ long long factorial(int a){
     long long fact=1;
     if (a<0)
     {
-        fact = -fact;
-        a =-a; 
+        fact = -fact; 
     }
     
     if (a!=0)
@@ -21,6 +20,13 @@ int main(){
     printf("Enter a number: ");
     scanf("%d",&n);
     long long ans=factorial(n);
-    printf("%d! = %lld",n,ans);
+    if (n>=0)
+    {
+        printf("%d! = %lld",n,ans);
+    }
+    else{
+        printf("%d! = -%lld",n,ans);
+    }
+    
     return 0;
 }
